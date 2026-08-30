@@ -11,8 +11,9 @@ cask "vitaline" do
   homepage "https://github.com/yagizkambak/vitaline"
 
   # The app is unsigned. If the quarantine flag stays, Gatekeeper says "damaged,
-  # move to Trash"; the user needs to run `brew install --cask --no-quarantine`.
-  # We can't force this from inside the cask, Homebrew deliberately disallows it.
+  # move to Trash"; the user needs to run `xattr -cr` on it after install
+  # (see caveats below). Homebrew removed --no-quarantine in 4.7, so there's
+  # no way to skip this from the install command anymore.
   app "Vitaline.app"
 
   zap trash: [
@@ -25,9 +26,5 @@ cask "vitaline" do
     of the quarantine flag:
 
       xattr -cr "/Applications/Vitaline.app"
-
-    To avoid this on the next install:
-
-      brew install --cask --no-quarantine vitaline
   EOS
 end

@@ -6,11 +6,17 @@ Personal Homebrew tap for [yagizkambak](https://github.com/yagizkambak)'s casks.
 
 ```
 brew tap yagizkambak/tap
-brew install --cask --no-quarantine vitaline
+brew trust --cask yagizkambak/tap/vitaline
+brew install --cask vitaline
 ```
 
-`--no-quarantine` is required: [Vitaline](https://github.com/yagizkambak/vitaline)
-is unsigned, so it won't open if installed with the quarantine flag set.
+`brew trust` is required since Homebrew 6 for any third-party tap.
+[Vitaline](https://github.com/yagizkambak/vitaline) is also unsigned, so
+Gatekeeper may still block it after install — if so:
+
+```
+xattr -cr "/Applications/Vitaline.app"
+```
 
 ## Casks
 
