@@ -3,7 +3,7 @@
 # an Apple Developer ID, this tap is the only viable path.
 cask "vitaline" do
   version "0.1.0"
-  sha256 "f108269c691955355bb14114ccb1427e3d5d8ff38f5da6fa1988922a81d348c9"
+  sha256 "50d1fb09a56b7eab1ad8c7940096a1270594a7b194fe521cbd9c734353c08af1"
 
   url "https://github.com/yagizkambak/vitaline/releases/download/v#{version}/Vitaline_#{version}_universal.dmg"
   name "Vitaline"
