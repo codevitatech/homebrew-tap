@@ -2,13 +2,13 @@
 # the official tap (deadline September 2026). Unless the app is signed with
 # an Apple Developer ID, this tap is the only viable path.
 cask "vitaline" do
-  version "0.2.0"
-  sha256 "933101aeb0831423d63532cf1cd4830ed981ad190cdd7c9eaf9a6e3cd5125251"
+  version "0.2.1"
+  sha256 "c28ef20e54faaa90111c2ff66672c4a7df0e235801e56a89db3a85ace11e7295"
 
-  url "https://github.com/yagizkambak/vitaline/releases/download/v#{version}/Vitaline_#{version}_universal.dmg"
+  url "https://github.com/codevitatech/vitaline/releases/download/v#{version}/Vitaline_#{version}_universal.dmg"
   name "Vitaline"
   desc "Shows GitLab/GitHub/Azure pipeline status in the macOS notch"
-  homepage "https://github.com/yagizkambak/vitaline"
+  homepage "https://codevita.solutions/vitaline/"
 
   # The app is unsigned. If the quarantine flag stays, Gatekeeper says "damaged,
   # move to Trash"; the user needs to run `xattr -cr` on it after install
