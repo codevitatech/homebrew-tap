@@ -1,24 +1,23 @@
 # homebrew-tap
 
-Personal Homebrew tap for [yagizkambak](https://github.com/yagizkambak)'s casks.
+Homebrew tap for [CodeVita](https://codevita.solutions)'s apps.
 
-## Install
+## Vitaline
 
 ```
-brew tap yagizkambak/tap
-brew trust --cask yagizkambak/tap/vitaline
+brew tap codevitatech/tap
+brew trust --cask codevitatech/tap/vitaline
 brew install --cask vitaline
 ```
 
-`brew trust` is required since Homebrew 6 for any third-party tap.
-[Vitaline](https://github.com/yagizkambak/vitaline) is also unsigned, so
-Gatekeeper may still block it after install — if so:
+`brew trust` is required since Homebrew 6 for any third-party tap. Vitaline is
+not signed yet, so Gatekeeper may still block it after install. If so:
 
 ```
 xattr -cr "/Applications/Vitaline.app"
 ```
 
-## Casks
+If you tapped `yagizkambak/tap` before, it keeps working: that address now
+points here.
 
-- **vitaline** — CI pipeline status as a notch-style HUD for GitLab, GitHub
-  Actions, and Azure DevOps.
+More: https://codevita.solutions/vitaline/
